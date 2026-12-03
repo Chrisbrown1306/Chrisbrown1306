@@ -68,7 +68,6 @@
 - **HackerRank certifications (Nov 2026):** Software Engineer · SQL (Advanced) · REST API · JavaScript Specialist · Angular (Intermediate)
 - **JEE Main 2023:** 97 percentile
 - **LeetCode:** 300+ problems solved
-- **PR and Marketing Head, Abhivyakti 2026** (IIIT Nagpur annual fest)
 
 ## 💻 Tech Stack
 
